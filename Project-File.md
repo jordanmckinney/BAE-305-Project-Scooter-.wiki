@@ -2,7 +2,7 @@
 
 # By: Jordan McKinney
 
-## Summary
+###Summary
 Is the summary of appropriate length? Does it describe the project and results?
 For our project we would like to modify my custom built electric bicycle. Our proposal is comprised of two individual ideas that could be combined into one if neither of our ideas are sufficiently difficult.
 
